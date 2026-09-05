@@ -5,7 +5,8 @@
 ### Features:
 1. Autocomplete bricks and formulas
 2. edit bricks and formulas
+3. Generate new bricks and formulas
 
-Size on disk: 800 MB
+Size on disk: 500 MB
 
-*NewCatroid 2.2.0 soon :]*
+*NewCatroid 2.3.0 soon :]*
